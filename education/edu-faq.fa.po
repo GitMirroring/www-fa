@@ -6,7 +6,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: edu-faq.html\n"
-"POT-Creation-Date: 2020-05-31 05:26+0000\n"
+"POT-Creation-Date: 2021-05-26 21:26+0000\n"
 "PO-Revision-Date: 2021-05-13 23:36-0400\n"
 "Last-Translator: Amin Bandali <bandali@gnu.org>\n"
 "Language-Team: Persian <www-fa-general@gnu.org>\n"
@@ -244,7 +244,9 @@ msgstr ""
 "ترجمه</a> را ببینید."
 
 #. type: Content of: <div><p>
-msgid "Copyright &copy; 2011, 2016, 2020 Free Software Foundation, Inc."
+#, fuzzy
+#| msgid "Copyright &copy; 2011, 2016, 2020 Free Software Foundation, Inc."
+msgid "Copyright &copy; 2011, 2016, 2020, 2021 Free Software Foundation, Inc."
 msgstr "Copyright &copy; 2011, 2016, 2020 Free Software Foundation, Inc."
 
 #. type: Content of: <div><p>

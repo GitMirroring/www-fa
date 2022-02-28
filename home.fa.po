@@ -10,7 +10,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: home.html\n"
-"POT-Creation-Date: 2021-01-12 11:26+0000\n"
+"POT-Creation-Date: 2022-02-03 14:57+0000\n"
 "PO-Revision-Date: 2021-05-12 21:13-0400\n"
 "Last-Translator: Amin Bandali <bandali@gnu.org>\n"
 "Language-Team: Persian <www-fa-general@gnu.org>\n"
@@ -58,12 +58,26 @@ msgid "English"
 msgstr "انگلیسی"
 
 #. type: Attribute 'label' of: <div><div><div><video><track>
+msgid "Spanish"
+msgstr ""
+
+#. type: Attribute 'label' of: <div><div><div><video><track>
 msgid "Persian"
 msgstr "فارسی"
 
 #. type: Attribute 'label' of: <div><div><div><video><track>
 msgid "French"
 msgstr "فرانسوی"
+
+#. type: Attribute 'label' of: <div><div><div><video><track>
+#, fuzzy
+#| msgid "Brazilian"
+msgid "Italian"
+msgstr "برزیلی"
+
+#. type: Attribute 'label' of: <div><div><div><video><track>
+msgid "Dutch"
+msgstr ""
 
 #. type: Attribute 'label' of: <div><div><div><video><track>
 msgid "Brazilian"
@@ -110,7 +124,7 @@ msgstr ""
 msgid "<a href=\"/distros/free-distros.html\">Try GNU/Linux</a>"
 msgstr "<a href=\"/distros/free-distros.html\">گنو/لینوکس را امتحان کنید</a>"
 
-#. #if expr="$DISTRO = dragora"
+#. #if expr="$DISTRO = dragora" 
 #. type: Content of: <div><div><div><div><a>
 msgid "<a href=\"/distros/screenshots/dragora-ice.png\">"
 msgstr "<a href=\"/distros/screenshots/dragora-ice.png\">"
@@ -133,8 +147,8 @@ msgstr ""
 "<small><a href=\"https://dragora.org/en/index.html\"> دراگورا‌۳.۰-بتا۱</a> با "
 "مدیر پنجره شخصی‌سازی شده <a href=\"https://ice-wm.org/\"> IceWM</a></small>"
 
-#. #endif
-#. #if expr="$DISTRO = guix"
+#. #endif 
+#. #if expr="$DISTRO = guix" 
 #. type: Content of: <div><div><div><div><a>
 msgid "<a href=\"/distros/screenshots/guixSD-gnome3.jpg\">"
 msgstr "<a href=\"/distros/screenshots/guixSD-gnome3.jpg\">"
@@ -153,8 +167,8 @@ msgstr ""
 "\"https://www.gnome.org/\">گنوم&nbsp;۳</a>، مرورگر وب Epiphany، پخش‌کننده "
 "ویدئو Totem، و ترمینال گنوم</small>"
 
-#. #endif
-#. #if expr="$DISTRO = hyperbola"
+#. #endif 
+#. #if expr="$DISTRO = hyperbola" 
 #. type: Content of: <div><div><div><div><a>
 msgid "<a href=\"/distros/screenshots/hyperbola-i3.png\">"
 msgstr "<a href=\"/distros/screenshots/hyperbola-i3.png\">"
@@ -174,8 +188,8 @@ msgstr ""
 "href=\"https://i3wm.org/\">مدیر پنجره i3</a>، cool-retro-term (ترمینال)، "
 "گیمپ (ویرایش‌گر عکس)، و Iceweasel-UXP (مرورگر وب)</small>"
 
-#. #endif
-#. #if expr="$DISTRO = parabola"
+#. #endif 
+#. #if expr="$DISTRO = parabola" 
 #. type: Content of: <div><div><div><div><a>
 msgid "<a href=\"/distros/screenshots/parabola2020-lxde.jpg\">"
 msgstr "<a href=\"/distros/screenshots/parabola2020-lxde.jpg\">"
@@ -192,8 +206,8 @@ msgstr ""
 "<small><a href=\"https://www.parabola.nu\">پارابولا&nbsp;۲۰۲۰</a> با <a href="
 "\"http://lxde.sourceforge.net/about.html\">محیط رومیزی LXDE</a></small>"
 
-#. #endif
-#. #if expr="$DISTRO = pureos"
+#. #endif 
+#. #if expr="$DISTRO = pureos" 
 #. type: Content of: <div><div><div><div><a>
 msgid "<a href=\"/distros/screenshots/pureos8-gnome3.jpg\">"
 msgstr "<a href=\"/distros/screenshots/pureos8-gnome3.jpg\">"
@@ -212,20 +226,31 @@ msgstr ""
 "<a href=\"https://www.gnome.org/\">گنوم&nbsp;۳</a>، PureBrowser (مرورگر وب)، "
 "و گیمپ (ویرایش‌گر تصویر)</small>"
 
-#. #endif
-#. #if expr="$DISTRO = trisquel"
+#. #endif 
+#. #if expr="$DISTRO = trisquel" 
 #. type: Content of: <div><div><div><div><a>
-msgid "<a href=\"https://trisquel.info/files/screenshots/etiona-media.jpg\">"
+#, fuzzy
+#| msgid ""
+#| "<a href=\"https://trisquel.info/files/screenshots/etiona-media.jpg\">"
+msgid "<a href=\"https://trisquel.info/files/screenshots/t10-office_0.jpg\">"
 msgstr "<a href=\"https://trisquel.info/files/screenshots/etiona-media.jpg\">"
 
 #. type: Attribute 'alt' of: <div><div><div><div><div><a><img>
-msgid "&nbsp;[Screenshot of Trisquel&nbsp;9 with MATE desktop]&nbsp;"
+#, fuzzy
+#| msgid "&nbsp;[Screenshot of Trisquel&nbsp;9 with MATE desktop]&nbsp;"
+msgid "&nbsp;[Screenshot of Trisquel&nbsp;10 with MATE desktop]&nbsp;"
 msgstr "&nbsp;[عکس صفحه تریسکل&nbsp;۹ با محیط رومیزی ماته]&nbsp;"
 
 #. type: Content of: <div><div><div><div><p>
+#, fuzzy
+#| msgid ""
+#| "<small><a href=\"https://trisquel.info\">Trisquel&nbsp;9</a> with <a href="
+#| "\"https://mate-desktop.org/\">MATE</a> desktop, and VLC media player</"
+#| "small>"
 msgid ""
-"<small><a href=\"https://trisquel.info\">Trisquel&nbsp;9</a> with <a href="
-"\"https://mate-desktop.org/\">MATE</a> desktop, and VLC media player</small>"
+"<small><a href=\"https://trisquel.info\">Trisquel&nbsp;10</a> with <a href="
+"\"https://mate-desktop.org/\">MATE</a> desktop, and part of the <a href="
+"\"https://www.libreoffice.org/\">LibreOffice</a> suite.</small>"
 msgstr ""
 "<small><a href=\"https://trisquel.info\">تریسکل&nbsp;۹</a> با محیط رومیزی <a "
 "href=\"https://mate-desktop.org/\">ماته</a>، و پخش‌کننده ویدئو VLC</small>"
@@ -454,10 +479,49 @@ msgstr "<a href=\"/gnu/gnu.html\">اطلاعات بیشتر</a>"
 
 #. type: Content of: <div><div><div><p>
 msgid ""
-"<strong>The GNU Project supports the Free Software Foundation's petition to "
-"call on school administrators around the world to stop requiring students to "
-"run nonfree software. <a href=\"https://my.fsf.org/give-students-userfreedom"
-"\">Sign the petition for freedom in the classroom</a></strong>."
+"This year, choose Freedom as a gift.  Here's an <strong><a href=\"https://"
+"www.fsf.org/blogs/community/fsf-giving-guide-freedom-is-the-greatest-gift-of-"
+"all\"> Ethical Tech Giving Guide</a></strong>"
+msgstr ""
+
+#. type: Content of: <div><div><div><p>
+msgid ""
+"<strong>UK universities find that <a href=\"https://www.theguardian.com/"
+"education/2021/jul/13/covid-has-been-a-big-catalyst-universities-plan-for-"
+"post-pandemic-life\">many students are fed up with virtual courses and want "
+"to attend class physically</a>. Others feel the opposite.</strong>"
+msgstr ""
+
+#. type: Content of: <div><div><div><p>
+msgid ""
+"If you are a student, or have been admitted, and you are disgusted with "
+"being forced to use nonfree software for school, now is your chance to make "
+"a difference &mdash; tell the university you don't want to do that. Be civil "
+"to the staff, but show how strongly you feel this."
+msgstr ""
+
+#. type: Content of: <div><div><div><p>
+msgid ""
+"<strong>GNU and FSF move official IRC channels to Libera.Chat network.  Read "
+"the full <a href=\"https://lists.gnu.org/archive/html/info-gnu/2021-06/"
+"msg00005.html\">announcement</a></strong> and the follow-up <strong><a href="
+"\"https://lists.gnu.org/archive/html/info-gnu/2021-06/msg00007.html"
+"\">update</a></strong>."
+msgstr ""
+
+#. type: Content of: <div><div><div><p>
+#, fuzzy
+#| msgid ""
+#| "<strong>The GNU Project supports the Free Software Foundation's petition "
+#| "to call on school administrators around the world to stop requiring "
+#| "students to run nonfree software. <a href=\"https://my.fsf.org/give-"
+#| "students-userfreedom\">Sign the petition for freedom in the classroom</"
+#| "a></strong>."
+msgid ""
+"The GNU Project supports the Free Software Foundation's petition to call on "
+"school administrators around the world to stop requiring students to run "
+"nonfree software. <a href=\"https://my.fsf.org/give-students-userfreedom"
+"\">Sign the petition for freedom in the classroom</a>."
 msgstr ""
 "<strong>پروژه گنو از دادخواست بنیاد نرم‌افزار آزاد به مدیران مدارس در سراسر "
 "دنیا برای توقف ملزم کردن دانش‌آموزان و دانش‌جویان به اجرای نرم‌افزار غیرآزاد "
@@ -465,10 +529,16 @@ msgstr ""
 "دادخواست برای آزادی در کلاس درس را امضا کنید</a></strong>."
 
 #. type: Content of: <div><div><div><p>
+#, fuzzy
+#| msgid ""
+#| "<strong>The GNU Project strongly urges the community to communicate in "
+#| "ways that are friendly, welcoming and kind. See the <a href=\"/philosophy/"
+#| "kind-communication.html\"> GNU Kind Communications Guidelines</a></"
+#| "strong>."
 msgid ""
-"<strong>The GNU Project strongly urges the community to communicate in ways "
-"that are friendly, welcoming and kind. See the <a href=\"/philosophy/kind-"
-"communication.html\"> GNU Kind Communications Guidelines</a></strong>."
+"The GNU Project strongly urges the community to communicate in ways that are "
+"friendly, welcoming and kind. See the <a href=\"/philosophy/kind-"
+"communication.html\"> GNU Kind Communications Guidelines</a>."
 msgstr ""
 "<strong>پروژه گنو از اجتماع می‌خواهد تا با روش‌های دوستانه و مهربانانه با "
 "یک‌دیگر ارتباط برقرار کنند. <a href=\"/philosophy/kind-communication.html\"> "
@@ -674,17 +744,17 @@ msgstr ""
 #
 #
 #
-#. TRANSLATORS: Ignore the original text in this paragraph,
-#. replace it with the translation of these two:
-#. We work hard and do our best to provide accurate, good quality
-#. translations.  However, we are not exempt from imperfection.
-#. Please send your comments and general suggestions in this regard
-#. to <a href="mailto:web-translators@gnu.org">
-#. &lt;web-translators@gnu.org&gt;</a>.</p>
-#. <p>For information on coordinating and contributing translations of
-#. our web pages, see <a
-#. href="/server/standards/README.translations.html">Translations
-#. README</a>.
+#.  TRANSLATORS: Ignore the original text in this paragraph,
+#.         replace it with the translation of these two:
+#.         We work hard and do our best to provide accurate, good quality
+#.         translations.  However, we are not exempt from imperfection.
+#.         Please send your comments and general suggestions in this regard
+#.         to <a href="mailto:web-translators@gnu.org">
+#.         &lt;web-translators@gnu.org&gt;</a>.</p>
+#.         <p>For information on coordinating and contributing translations of
+#.         our web pages, see <a
+#.         href="/server/standards/README.translations.html">Translations
+#.         README</a>. 
 #. type: Content of: <div><div><p>
 msgid ""
 "Please see the <a href=\"/server/standards/README.translations.html"
@@ -699,8 +769,12 @@ msgstr ""
 "ترجمه</a> را ببینید."
 
 #. type: Content of: <div><p>
+#, fuzzy
+#| msgid ""
+#| "Copyright &copy; 1996-2021 <a href=\"http://www.fsf.org\">Free Software "
+#| "Foundation</a>, Inc."
 msgid ""
-"Copyright &copy; 1996-2021 <a href=\"http://www.fsf.org\">Free Software "
+"Copyright &copy; 1996-2022 <a href=\"http://www.fsf.org\">Free Software "
 "Foundation</a>, Inc."
 msgstr ""
 "Copyright &copy; 1996-2021 <a href=\"http://www.fsf.org\">Free Software "
@@ -721,7 +795,7 @@ msgstr ""
 msgid "*GNUN-SLOT: TRANSLATOR'S CREDITS*"
 msgstr "ترجمه از <a href=\"mailto:bandali@gnu.org\">امین بندعلی</a>."
 
-#. timestamp start
+#.  timestamp start 
 #. type: Content of: <div><p>
 msgid "Updated:"
 msgstr "آخرین به‌روزرسانی:"

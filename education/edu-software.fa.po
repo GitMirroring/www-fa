@@ -6,7 +6,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: edu-software.html\n"
-"POT-Creation-Date: 2020-10-28 18:56+0000\n"
+"POT-Creation-Date: 2021-05-26 21:26+0000\n"
 "PO-Revision-Date: 2021-05-14 00:21-0400\n"
 "Last-Translator: Amin Bandali <bandali@gnu.org>\n"
 "Language-Team: Persian <www-fa-general@gnu.org>\n"
@@ -232,8 +232,12 @@ msgstr ""
 "ترجمه</a> را ببینید."
 
 #. type: Content of: <div><p>
+#, fuzzy
+#| msgid ""
+#| "Copyright &copy; 2011, 2012, 2016, 2017, 2019, 2020 Free Software "
+#| "Foundation, Inc."
 msgid ""
-"Copyright &copy; 2011, 2012, 2016, 2017, 2019, 2020 Free Software "
+"Copyright &copy; 2011, 2012, 2016, 2017, 2019, 2020, 2021 Free Software "
 "Foundation, Inc."
 msgstr ""
 "Copyright &copy; 2011, 2012, 2016, 2017, 2019, 2020 Free Software "
