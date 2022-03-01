@@ -2,7 +2,7 @@
 # Copyright (C) 2005-2017 Free Software Foundation, Inc.
 # This file is distributed under the same license as the home.html page.
 # Iiriix Esmaeeli <abbas AT gnu DOT org>, 2005-2017.
-# Amin Bandali <bandali@gnu.org>, 2021.
+# Amin Bandali <bandali@gnu.org>, 2021-2022.
 # April 2017: fix a link (T. Godefroy).
 # Nov 2017, March 2018: unfuzzify.
 # March 2020: update links & package list.
@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: home.html\n"
 "POT-Creation-Date: 2022-02-03 14:57+0000\n"
-"PO-Revision-Date: 2021-05-12 21:13-0400\n"
+"PO-Revision-Date: 2022-02-28 21:27-0500\n"
 "Last-Translator: Amin Bandali <bandali@gnu.org>\n"
 "Language-Team: Persian <www-fa-general@gnu.org>\n"
 "Language: fa\n"
@@ -59,7 +59,7 @@ msgstr "انگلیسی"
 
 #. type: Attribute 'label' of: <div><div><div><video><track>
 msgid "Spanish"
-msgstr ""
+msgstr "اسپانیایی"
 
 #. type: Attribute 'label' of: <div><div><div><video><track>
 msgid "Persian"
@@ -70,14 +70,12 @@ msgid "French"
 msgstr "فرانسوی"
 
 #. type: Attribute 'label' of: <div><div><div><video><track>
-#, fuzzy
-#| msgid "Brazilian"
 msgid "Italian"
-msgstr "برزیلی"
+msgstr "ایتالیایی"
 
 #. type: Attribute 'label' of: <div><div><div><video><track>
 msgid "Dutch"
-msgstr ""
+msgstr "هلندی"
 
 #. type: Attribute 'label' of: <div><div><div><video><track>
 msgid "Brazilian"
@@ -229,31 +227,22 @@ msgstr ""
 #. #endif 
 #. #if expr="$DISTRO = trisquel" 
 #. type: Content of: <div><div><div><div><a>
-#, fuzzy
-#| msgid ""
-#| "<a href=\"https://trisquel.info/files/screenshots/etiona-media.jpg\">"
 msgid "<a href=\"https://trisquel.info/files/screenshots/t10-office_0.jpg\">"
-msgstr "<a href=\"https://trisquel.info/files/screenshots/etiona-media.jpg\">"
+msgstr "<a href=\"https://trisquel.info/files/screenshots/t10-office_0.jpg\">"
 
 #. type: Attribute 'alt' of: <div><div><div><div><div><a><img>
-#, fuzzy
-#| msgid "&nbsp;[Screenshot of Trisquel&nbsp;9 with MATE desktop]&nbsp;"
 msgid "&nbsp;[Screenshot of Trisquel&nbsp;10 with MATE desktop]&nbsp;"
-msgstr "&nbsp;[عکس صفحه تریسکل&nbsp;۹ با محیط رومیزی ماته]&nbsp;"
+msgstr "&nbsp;[عکس صفحه تریسکل&nbsp;۱۰ با محیط رومیزی ماته]&nbsp;"
 
 #. type: Content of: <div><div><div><div><p>
-#, fuzzy
-#| msgid ""
-#| "<small><a href=\"https://trisquel.info\">Trisquel&nbsp;9</a> with <a href="
-#| "\"https://mate-desktop.org/\">MATE</a> desktop, and VLC media player</"
-#| "small>"
 msgid ""
 "<small><a href=\"https://trisquel.info\">Trisquel&nbsp;10</a> with <a href="
 "\"https://mate-desktop.org/\">MATE</a> desktop, and part of the <a href="
 "\"https://www.libreoffice.org/\">LibreOffice</a> suite.</small>"
 msgstr ""
-"<small><a href=\"https://trisquel.info\">تریسکل&nbsp;۹</a> با محیط رومیزی <a "
-"href=\"https://mate-desktop.org/\">ماته</a>، و پخش‌کننده ویدئو VLC</small>"
+"<small><a href=\"https://trisquel.info\">تریسکل&nbsp;۱۰</a> با محیط رومیزی "
+"<a href=\"https://mate-desktop.org/\">ماته</a>، و بخشی از مجموعهٔ اداری <a "
+"href=\"https://www.libreoffice.org/\">لیبره‌آفیس</a>.</small>"
 
 #. type: Content of: <div><div><div><div><div><a>
 msgid "<a href=\"/home.html?distro=dragora#gnu-linux\">"
@@ -483,6 +472,9 @@ msgid ""
 "www.fsf.org/blogs/community/fsf-giving-guide-freedom-is-the-greatest-gift-of-"
 "all\"> Ethical Tech Giving Guide</a></strong>"
 msgstr ""
+"امسال آزادی را هدیه کنید.  از <strong><a href=\"https://www.fsf.org/blogs/"
+"community/fsf-giving-guide-freedom-is-the-greatest-gift-of-all\">راهنمای "
+"اهدای فناوری‌های اخلاقی</a></strong> دیدن کنید"
 
 #. type: Content of: <div><div><div><p>
 msgid ""
@@ -491,6 +483,11 @@ msgid ""
 "post-pandemic-life\">many students are fed up with virtual courses and want "
 "to attend class physically</a>. Others feel the opposite.</strong>"
 msgstr ""
+"<strong>دانشگاه‌های انگلستان به این دست یافته‌اند که <a href=\"https://www."
+"theguardian.com/education/2021/jul/13/covid-has-been-a-big-catalyst-"
+"universities-plan-for-post-pandemic-life\">بسیاری از دانشجویان از کلاس‌های "
+"مجازی خسته شده‌اند و می‌خواهند به صورت حضوری در کلاس‌ها شرکت کنند</a>. بقیه نظر "
+"عکس دارند.</strong>"
 
 #. type: Content of: <div><div><div><p>
 msgid ""
@@ -499,6 +496,11 @@ msgid ""
 "a difference &mdash; tell the university you don't want to do that. Be civil "
 "to the staff, but show how strongly you feel this."
 msgstr ""
+"اگر شما یک دانشجو یا دانش‌آموز هستید یا از یک دانشگاه یا مدرسه پذیرش "
+"گرفته‌اید، و از اینکه مجبور به استفاده از نرم‌افزار انحصاری برای تحصیل هستید "
+"منزجر هستید، هم‌اکنون می‌توانید تغییر ایجاد کنید &mdash; به دانشگاه بگویید که "
+"نمی‌خواهید از نرم‌افزار انحصاری استفاده کنید. محترمانه به کارکنان داشنگاه "
+"بگویید که چقدر این مسئله برایتان مهم است."
 
 #. type: Content of: <div><div><div><p>
 msgid ""
@@ -508,41 +510,33 @@ msgid ""
 "\"https://lists.gnu.org/archive/html/info-gnu/2021-06/msg00007.html"
 "\">update</a></strong>."
 msgstr ""
+"<strong>گنو و بنیاد نرم‌افزار آزاد کانال‌های آی‌آرسی خود را به لیبرا.چت منتقل "
+"کرده‌اند.  نسخهٔ کامل <a href=\"https://lists.gnu.org/archive/html/info-"
+"gnu/2021-06/msg00005.html\">اطلاعیهٔ اولیه</a></strong> و <strong><a href="
+"\"https://lists.gnu.org/archive/html/info-gnu/2021-06/msg00007.html"
+"\">اطلاعیهٔ ثانویه</a> را بخوانید</strong>."
 
 #. type: Content of: <div><div><div><p>
-#, fuzzy
-#| msgid ""
-#| "<strong>The GNU Project supports the Free Software Foundation's petition "
-#| "to call on school administrators around the world to stop requiring "
-#| "students to run nonfree software. <a href=\"https://my.fsf.org/give-"
-#| "students-userfreedom\">Sign the petition for freedom in the classroom</"
-#| "a></strong>."
 msgid ""
 "The GNU Project supports the Free Software Foundation's petition to call on "
 "school administrators around the world to stop requiring students to run "
 "nonfree software. <a href=\"https://my.fsf.org/give-students-userfreedom"
 "\">Sign the petition for freedom in the classroom</a>."
 msgstr ""
-"<strong>پروژه گنو از دادخواست بنیاد نرم‌افزار آزاد به مدیران مدارس در سراسر "
-"دنیا برای توقف ملزم کردن دانش‌آموزان و دانش‌جویان به اجرای نرم‌افزار غیرآزاد "
-"پشتیبانی می‌کند. <a href=\"https://my.fsf.org/give-students-userfreedom\">این "
-"دادخواست برای آزادی در کلاس درس را امضا کنید</a></strong>."
+"پروژه گنو از دادخواست بنیاد نرم‌افزار آزاد به مدیران مدارس در سراسر دنیا برای "
+"توقف ملزم کردن دانش‌آموزان و دانش‌جویان به اجرای نرم‌افزار غیرآزاد پشتیبانی "
+"می‌کند. <a href=\"https://my.fsf.org/give-students-userfreedom\">این دادخواست "
+"برای آزادی در کلاس درس را امضا کنید</a>."
 
 #. type: Content of: <div><div><div><p>
-#, fuzzy
-#| msgid ""
-#| "<strong>The GNU Project strongly urges the community to communicate in "
-#| "ways that are friendly, welcoming and kind. See the <a href=\"/philosophy/"
-#| "kind-communication.html\"> GNU Kind Communications Guidelines</a></"
-#| "strong>."
 msgid ""
 "The GNU Project strongly urges the community to communicate in ways that are "
 "friendly, welcoming and kind. See the <a href=\"/philosophy/kind-"
 "communication.html\"> GNU Kind Communications Guidelines</a>."
 msgstr ""
-"<strong>پروژه گنو از اجتماع می‌خواهد تا با روش‌های دوستانه و مهربانانه با "
-"یک‌دیگر ارتباط برقرار کنند. <a href=\"/philosophy/kind-communication.html\"> "
-"راهنمای ارتباطات مهربانانه گنو</a> را ببینید</strong>."
+"پروژه گنو از اجتماع می‌خواهد تا با روش‌های دوستانه و مهربانانه با یک‌دیگر "
+"ارتباط برقرار کنند. <a href=\"/philosophy/kind-communication.html\"> راهنمای "
+"ارتباطات مهربانانه گنو</a> را ببینید."
 
 #. type: Content of: <div><div><div><h3><a>
 msgid ""
@@ -769,15 +763,11 @@ msgstr ""
 "ترجمه</a> را ببینید."
 
 #. type: Content of: <div><p>
-#, fuzzy
-#| msgid ""
-#| "Copyright &copy; 1996-2021 <a href=\"http://www.fsf.org\">Free Software "
-#| "Foundation</a>, Inc."
 msgid ""
 "Copyright &copy; 1996-2022 <a href=\"http://www.fsf.org\">Free Software "
 "Foundation</a>, Inc."
 msgstr ""
-"Copyright &copy; 1996-2021 <a href=\"http://www.fsf.org\">Free Software "
+"Copyright &copy; 1996-2022 <a href=\"http://www.fsf.org\">Free Software "
 "Foundation</a>, Inc."
 
 #. type: Content of: <div><p>
