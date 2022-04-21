@@ -115,7 +115,7 @@ translations := $(shell find . -name '*.$(TEAM).po' \
 # Master compendium (if present)
 master := $(wildcard $(wwwdir)server/gnun/compendia/master.$(TEAM).po)
 
-log := "Automatic merge from the master repository."
+log := "Merge changes from www"
 # Warning message for the `publish' rule.
 pubwmsg := "Warning (%s): \`%s\' does not exist\
 \n    (either obsolete or \`cvsupdate\' in $(wwwdir) needed).\n"
