@@ -10,8 +10,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: home.html\n"
-"POT-Creation-Date: 2022-02-03 14:57+0000\n"
-"PO-Revision-Date: 2022-02-28 21:27-0500\n"
+"POT-Creation-Date: 2022-04-12 00:55+0000\n"
+"PO-Revision-Date: 2022-04-20 21:11-0400\n"
 "Last-Translator: Amin Bandali <bandali@gnu.org>\n"
 "Language-Team: Persian <www-fa-general@gnu.org>\n"
 "Language: fa\n"
@@ -454,17 +454,38 @@ msgstr ""
 
 #. type: Content of: <div><div><p>
 msgid ""
-"GNU's own kernel, <a href=\"/software/hurd/hurd.html\">The Hurd</a>, was "
+"GNU's own kernel, the <a href=\"/software/hurd/hurd.html\">GNU Hurd</a>, was "
 "started in 1990 (before Linux was started).  Volunteers continue developing "
 "the Hurd because it is an interesting technical project."
 msgstr ""
-"هستهٔ گنو، <a href=\"/software/hurd/hurd.html\">هرد</a>، در سال ۱۹۹۰ شروع شد "
-"(قبل از شروع لینوکس).  داوطلبان به توسعه هرد ادامه می‌دهند برای اینکه یک "
-"پروژه فنی جالب است."
+"هستهٔ گنو، <a href=\"/software/hurd/hurd.html\">گنو هِرد</a>، در سال ۱۹۹۰ شروع "
+"شد (قبل از شروع لینوکس).  داوطلبان به توسعهٔ هرد ادامه می‌دهند برای اینکه یک "
+"پروژهٔ فنی جالب است."
 
 #. type: Content of: <div><div><p>
 msgid "<a href=\"/gnu/gnu.html\">More information</a>"
 msgstr "<a href=\"/gnu/gnu.html\">اطلاعات بیشتر</a>"
+
+#. type: Content of: <div><div><div><p>
+msgid ""
+"<strong>Live session: Richard Stallman &mdash; The state of the free "
+"software movement (2pm EDT, Wednesday, April 13, 2022)</strong>"
+msgstr ""
+"<strong>جلسه زنده: ریچارد استالمن &mdash; وضعیت جنبش نرم‌افزار آزاد (۲ بعد از "
+"ظهر، چهارشنبه ۱۳ آوریل ۲۰۲۲)</strong>"
+
+#. type: Content of: <div><div><div><p>
+msgid ""
+"Richard Stallman will be speaking about the free software movement and your "
+"freedom, and the progress and growing dangers in today's digital world of "
+"software.  His speech will be nontechnical, admission is gratis, and the "
+"public is encouraged to attend online, at <a href=\"https://www.fsf.org/live"
+"\">fsf.org/live</a>."
+msgstr ""
+"ریچارد استالمن دربارهٔ جنبش نرم‌افزار آزاد و آزادی شما، و پیشرفت‌ها و خطرات "
+"فزایندهٔ دنیای دیجیتال نرم‌افزاری امروزه سخنرانی خواهد کرد.  سخنرانی وی غیرفنی "
+"و ثبت‌نام رایگان خواهد بود، و عموم مردم به حضور آنلاین در جلسه از طریق <a "
+"href=\"https://www.fsf.org/live\">fsf.org/live</a> تشویق می‌شوند."
 
 #. type: Content of: <div><div><div><p>
 msgid ""
