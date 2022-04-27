@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: footer-text.html\n"
 "POT-Creation-Date: 2021-01-20 22:25+0000\n"
-"PO-Revision-Date: 2021-05-12 20:51-0400\n"
+"PO-Revision-Date: 2022-04-26 21:38-0400\n"
 "Last-Translator: Amin Bandali <bandali@gnu.org>\n"
 "Language-Team: Persian <www-fa-general@gnu.org>\n"
 "Language: fa\n"
@@ -43,7 +43,8 @@ msgstr "<a href=\"#header\"><span>بازگشت به بالا</span>&#9650;</a>"
 
 #. type: Content of: <div><blockquote><p><a>
 msgid "<a href=\"//www.fsf.org\">"
-msgstr "<a href=\"//www.fsf.org/\">"
+msgstr ""
+"</p><p style=\"direction:rtl; text-align:right\"><a href=\"//www.fsf.org/\">"
 
 #. type: Attribute 'alt' of: <div><blockquote><p><a><img>
 msgid "&nbsp;[FSF logo]&nbsp;"
