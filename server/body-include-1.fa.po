@@ -104,12 +104,3 @@ msgstr "&nbsp;[Languages - به زبان‌های دیگر]&nbsp;"
 #. type: Content of: <div><div>
 msgid "</a>"
 msgstr "</a>"
-
-#~ msgid ""
-#~ "<input name=\"phrase\" id=\"phrase\" type=\"text\" size=\"18\" accesskey="
-#~ "\"s\" value=\"Why GNU/Linux?\" onfocus=\"this.value=''\" /> <input type="
-#~ "\"submit\" value=\"Search\" />"
-#~ msgstr ""
-#~ "<input name=\"phrase\" id=\"phrase\" type=\"text\" size=\"18\" accesskey="
-#~ "\"s\" value=\"چرا گنو/لینوکس؟\" onfocus=\"this.value=''\" /> <input type="
-#~ "\"submit\" value=\"جستجو\" />"
