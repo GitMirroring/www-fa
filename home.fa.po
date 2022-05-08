@@ -10,8 +10,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: home.html\n"
-"POT-Creation-Date: 2022-04-23 18:55+0000\n"
-"PO-Revision-Date: 2022-04-26 21:47-0400\n"
+"POT-Creation-Date: 2022-05-03 09:55+0000\n"
+"PO-Revision-Date: 2022-05-08 14:25-0400\n"
 "Last-Translator: Amin Bandali <bandali@gnu.org>\n"
 "Language-Team: Persian <www-fa-general@gnu.org>\n"
 "Language: fa\n"
@@ -399,13 +399,14 @@ msgstr ""
 #. type: Content of: <div><div><p>
 msgid ""
 "Nowadays the free software movement goes far beyond developing the GNU "
-"system.  See <a href=\"https://fsf.org\">the Free Software Foundation's web "
-"site</a> for more about what we do, and a list of <a href=\"/help\">ways you "
-"can help</a>."
+"system.  See <a href=\"https://www.fsf.org\">the Free Software Foundation's "
+"web site</a> for more about what we do, and a list of <a href=\"/help\">ways "
+"you can help</a>."
 msgstr ""
 "این روزها جنبش نرم‌افزار آزاد بسیار فراتر از توسعه سیستم گنو رفته است.   <a "
-"href=\"https://fsf.org\">سایت بنیاد نرم‌افزار آزاد</a> را ببینید برای آنچه ما "
-"انجام می‌دهیم، و لیست <a href=\"/help\">راه‌هایی که شما می‌توانید کمک کنید</a>."
+"href=\"https://www.fsf.org\">سایت بنیاد نرم‌افزار آزاد</a> را ببینید برای "
+"آنچه ما انجام می‌دهیم، و لیست <a href=\"/help\">راه‌هایی که شما می‌توانید کمک "
+"کنید</a>."
 
 #. type: Content of: <div><div><h2>
 msgid "More about GNU"
@@ -470,14 +471,13 @@ msgstr "<a href=\"/gnu/gnu.html\">اطلاعات بیشتر</a>"
 #. type: Content of: <div><div><div><p>
 msgid ""
 "<strong>Richard Stallman spoke about The State of the Free Software Movement "
-"on April 13, 2022. <a href=\"https://media.libreplanet.org/u/libreplanet/m/"
-"the-state-of-the-free-software-movement/\"> Audio recording</a> is available."
+"on April 13, 2022. <a href=\"//audio-video.gnu.org/audio/2022-04-13-rms-"
+"state-of-the-free-software-movement.ogg\"> Audio recording</a> is available."
 "</strong>"
 msgstr ""
 "<strong>ریچارد استالمن در ۱۳ آوریل ۲۰۲۲ در مورد وضعیت جنبش نرم‌افزار آزاد "
-"سخرانی کرد. <a href=\"https://media.libreplanet.org/u/libreplanet/m/the-"
-"state-of-the-free-software-movement/\">ضبط صوتی</a> سخنرانی موجود است.</"
-"strong>"
+"سخرانی کرد. <a href=\"//audio-video.gnu.org/audio/2022-04-13-rms-state-of-"
+"the-free-software-movement.ogg\">ضبط صوتی</a> سخنرانی موجود است.</strong>"
 
 #. type: Content of: <div><div><div><p>
 msgid ""
@@ -488,32 +488,6 @@ msgstr ""
 "پروژه گنو از اجتماع می‌خواهد تا به طور دوستانه و صمیمانه و مهربانانه با "
 "یک‌دیگر معاشرت کنند. <a href=\"/philosophy/kind-communication.html\"> راهنمای "
 "معاشرت مهربانانه گنو</a> را ببینید."
-
-#. type: Content of: <div><div><div><p>
-msgid ""
-"<strong>UK universities find that <a href=\"https://www.theguardian.com/"
-"education/2021/jul/13/covid-has-been-a-big-catalyst-universities-plan-for-"
-"post-pandemic-life\">many students are fed up with virtual courses and want "
-"to attend class physically</a>. Others feel the opposite.</strong>"
-msgstr ""
-"<strong>دانشگاه‌های انگلستان به این دست یافته‌اند که <a href=\"https://www."
-"theguardian.com/education/2021/jul/13/covid-has-been-a-big-catalyst-"
-"universities-plan-for-post-pandemic-life\">بسیاری از دانشجویان از کلاس‌های "
-"مجازی خسته شده‌اند و می‌خواهند به صورت حضوری در کلاس‌ها شرکت کنند</a>. بقیه نظر "
-"عکس دارند.</strong>"
-
-#. type: Content of: <div><div><div><p>
-msgid ""
-"If you are a student, or have been admitted, and <strong>if you are "
-"disgusted with being forced to use nonfree software for school</strong>, now "
-"is your chance to make a difference &mdash;tell the university you don't "
-"want to do that. Be civil to the staff, but show how strongly you feel this."
-msgstr ""
-"اگر شما یک دانشجو یا دانش‌آموز هستید یا از یک دانشگاه یا مدرسه پذیرش "
-"گرفته‌اید، و <strong>اگر از اینکه مجبور به استفاده از نرم‌افزار انحصاری برای "
-"تحصیل هستید منزجر هستید</strong>، هم‌اکنون می‌توانید تغییر ایجاد کنید &mdash; "
-"به دانشگاه بگویید که نمی‌خواهید از نرم‌افزار انحصاری استفاده کنید. محترمانه به "
-"کارکنان دانشگاه بگویید که چقدر این مسئله برایتان مهم است."
 
 #. type: Content of: <div><div><div><p>
 msgid ""
@@ -528,18 +502,6 @@ msgstr ""
 "gnu/2021-06/msg00005.html\">اطلاعیهٔ اولیه</a></strong> و <strong><a href="
 "\"https://lists.gnu.org/archive/html/info-gnu/2021-06/msg00007.html"
 "\">اطلاعیهٔ ثانویه</a> را بخوانید</strong>."
-
-#. type: Content of: <div><div><div><p>
-msgid ""
-"The GNU Project supports the Free Software Foundation's petition to call on "
-"school administrators around the world to stop requiring students to run "
-"nonfree software. <a href=\"https://my.fsf.org/give-students-userfreedom"
-"\">Sign the petition for freedom in the classroom</a>."
-msgstr ""
-"پروژه گنو از دادخواست بنیاد نرم‌افزار آزاد به مدیران مدارس در سراسر دنیا برای "
-"توقف ملزم کردن دانش‌آموزان و دانش‌جویان به اجرای نرم‌افزار غیرآزاد پشتیبانی "
-"می‌کند. <a href=\"https://my.fsf.org/give-students-userfreedom\">این دادخواست "
-"برای آزادی در کلاس درس را امضا کنید</a>."
 
 #. type: Content of: <div><div><div><h3><a>
 msgid ""
@@ -559,89 +521,67 @@ msgstr "اقدام کنید"
 
 #. type: Content of: <div><div><div><ul><li>
 msgid ""
-"<strong>Support the efforts on net neutrality <a href=\"https://www."
-"freepress.net/issues/free-open-internet/net-neutrality\" title=\"Net "
-"neutrality in the United States of America\">in the USA</a></strong>, and in "
-"your home country."
-msgstr ""
-"<strong>از بی‌طرفی شبکه <a href=\"https://www.freepress.net/issues/free-open-"
-"internet/net-neutrality\" title=\"Net neutrality in the United States of "
-"America\">در ایالات متحده آمریکا</a></strong> و همچنین در کشور خودتان "
-"پشتیبانی کنید."
-
-#. type: Content of: <div><div><div><ul><li>
-msgid ""
-"Defend <a href=\"https://www.laquadrature.net/en/personnal-data/\"> privacy</"
-"a>, and support <a href=\"https://www.laquadrature.net/en/?s=copyright\"> "
-"global copyright reform</a> with <a href=\"https://www.laquadrature.net/en/"
-"\">LQDN</a>."
-msgstr ""
-"از <a href=\"https://www.laquadrature.net/en/personnal-data/\"> حریم خصوصی</"
-"a> دفاع کنید، و از <a href=\"https://www.laquadrature.net/en/?s=copyright\"> "
-"اصلاحات سراسری کپی‌رایت</a> با <a href=\"https://www.laquadrature.net/en/"
-"\">LQDN</a> پشتیبانی کنید."
-
-#. type: Content of: <div><div><div><ul><li>
-msgid ""
-"<strong><a href=\"http://www.fsf.org/campaigns\">Support current FSF "
+"<strong><a href=\"https://www.fsf.org/campaigns\">Support current FSF "
 "campaigns</a></strong>."
 msgstr ""
-"<strong><a href=\"http://www.fsf.org/campaigns\">از کمپین‌های فعلی FSF "
+"<strong><a href=\"https://www.fsf.org/campaigns\">از کمپین‌های فعلی FSF "
 "پشتیبانی کنید</a></strong>."
 
 #. type: Content of: <div><div><div><ul><li>
 msgid ""
-"Fight against software patents: <a href=\"http://www.endsoftpatents.org"
-"\">worldwide</a>, and <a href=\"/server/takeaction.html#swpat\">in Europe</"
-"a>."
+"<a href=\"https://my.fsf.org/give-students-userfreedom\">Sign the petition "
+"for freedom in the classroom</a>."
 msgstr ""
-"علیه ثبت اختراع (patent) های نرم‌افزاری مبارزه کنید: <a href=\"http://www."
-"endsoftpatents.org\">در سراسر جهان</a>، و <a href=\"/server/takeaction."
-"html#swpat\">در اروپا</a>."
+"<a href=\"https://my.fsf.org/give-students-userfreedom\">این دادخواست برای "
+"آزادی در کلاس درس را امضا کنید</a>."
+
+#. type: Content of: <div><div><div><ul><li>
+msgid ""
+"<a href=\"https://libreplanet.org/wiki/Group:Copilot_Watch_Group\">Join the "
+"Copilot Watch Group</a>."
+msgstr ""
+"<a href=\"https://libreplanet.org/wiki/Group:Copilot_Watch_Group\">به گروه "
+"دیده‌بان Copilot بپیوندید</a>."
 
 #. type: Content of: <div><div><div><p>
 msgid "<a href=\"/server/takeaction.html\">More action items</a>"
 msgstr "<a href=\"/server/takeaction.html\">موارد اقدام بیشتر</a>"
 
 #. type: Content of: <div><div><div><p>
+msgid "<strong>Can you help GNU with any of these projects?</strong>"
+msgstr "<strong>آیا می‌توانید به گنو در برخی از این پروژه‌ها کمک کنید؟</strong>"
+
+#. type: Content of: <div><div><div><ul><li>
 msgid ""
-"<strong>Can you contribute to any of these <a href=\"//www.fsf.org/campaigns/"
-"priority-projects/\">High Priority Areas</a>?</strong>"
+"<a href=\"/help/priority-projects.html\">GNU high priority enhancement "
+"projects</a>"
 msgstr ""
-"<strong>آیا می‌توانید در این <a href=\"//www.fsf.org/campaigns/priority-"
-"projects/\">حوزه‌های پر الویت</a> مشارکت کنید؟</strong>"
+"<a href=\"/help/priority-projects.html\">پروژه‌های بهبود و ارتقای پرالویت "
+"گنو</a>"
 
 #. type: Content of: <div><div><div><ul><li>
-msgid "Free phone operating system,"
-msgstr "سیستم عامل آزاد گوشی،"
+msgid ""
+"<a href=\"/help/music-subtraction.html\">Free program to subtract background "
+"music</a>"
+msgstr ""
+"<a href=\"/help/music-subtraction.html\">نرم‌افزار آزاد برای حذف موسیقی "
+"پس‌زمینه</a>"
 
-#. type: Content of: <div><div><div><ul><li>
-msgid "decentralization, federation and self-hosting,"
-msgstr "تمرکززدایی، فدراسیون و خود-میزبانی،"
-
-#. type: Content of: <div><div><div><ul><li>
-msgid "free drivers, firmware and hardware designs,"
-msgstr "درایورهای آزاد، طرح‌های سفت‌افزار و سخت‌افزار،"
-
-#. type: Content of: <div><div><div><ul><li>
-msgid "real-time voice and video chat,"
-msgstr "گفتگوی بی‌درنگ (real-time) صوتی و تصویری،"
-
-#. type: Content of: <div><div><div><ul><li>
-msgid "encourage contribution by people underrepresented in the community,"
-msgstr "تشویق مشارکت مردم کم‌نماینده یا اقلیت در اجتماع،"
-
-#. type: Content of: <div><div><div><ul><li>
-msgid "and more."
-msgstr "و بیشتر."
+#. type: Content of: <div><div><div><p>
+msgid ""
+"<strong>Can you contribute to any of the <a href=\"//www.fsf.org/campaigns/"
+"priority-projects/\">long-term high priority projects</a>?</strong>"
+msgstr ""
+"<strong>آیا می‌توانید در <a href=\"//www.fsf.org/campaigns/priority-projects/"
+"\">پروژه‌های بلندمدت پرالویت</a> مشارکت کنید؟</strong>"
 
 #. type: Content of: <div><div><div><p>
 msgid ""
 "<strong>Can you help <a href=\"/server/takeaction.html#unmaint\">maintain a "
-"GNU package</a>?</strong>"
+"GNU package</a>? These packages are looking for maintainers:</strong>"
 msgstr ""
 "<strong>آیا می‌توانید از <a href=\"/server/takeaction.html#unmaint\">یک بسته "
-"گنو سرپرستی کنید</a>؟</strong>"
+"گنو سرپرستی کنید</a>؟ این بسته‌ها نیاز به سرپرست دارند:</strong>"
 
 #. type: Content of: <div><div><div><ul><li>
 msgid ""
@@ -655,11 +595,7 @@ msgstr ""
 "software/halifax/\">halifax</a>, <a href=\"/software/mcron/\">mcron</a>, <a "
 "href=\"/software/quickthreads/\">quickthreads</a>"
 
-#. type: Content of: <div><div><div><ul><li>
-msgid ", are all looking for maintainers."
-msgstr "، همگی نیاز به سرپرست (maintainer) دارند."
-
-#. type: Content of: <div><div><div><ul><li>
+#. type: Content of: <div><div><div><p>
 msgid "Also, these packages are looking for co-maintainers:"
 msgstr "همچنین، این بسته‌ها نیاز به سرپرستان مشترک (co-maintainers) دارند:"
 
@@ -712,13 +648,13 @@ msgstr " "
 
 #. type: Content of: <p>
 msgid ""
-"The <a href=\"http://www.fsf.org/\">FSF</a> also has sister organizations in "
-"<a href=\"http://www.fsfe.org\">Europe</a>, <a href=\"http://www.fsfla.org/"
-"\">Latin America</a> and <a href=\"http://fsf.org.in/\">India</a>."
+"The <a href=\"https://www.fsf.org/\">FSF</a> also has sister organizations "
+"in <a href=\"https://fsfe.org/\">Europe</a>, <a href=\"https://www.fsfla.org/"
+"ikiwiki/\">Latin America</a> and <a href=\"https://fsf.org.in/\">India</a>."
 msgstr ""
-"<a href=\"http://www.fsf.org/\">FSF</a> همچنین سازمان‌های خواهر در <a href="
-"\"http://www.fsfe.org\">اروپا</a>، <a href=\"http://www.fsfla.org/\">آمریکای "
-"لاتین</a> و <a href=\"http://fsf.org.in/\">هند</a> دارد."
+"<a href=\"https://www.fsf.org/\">FSF</a> همچنین سازمان‌های خواهر در <a href="
+"\"https://fsfe.org/\">اروپا</a>، <a href=\"https://www.fsfla.org/ikiwiki/"
+"\">آمریکای لاتین</a> و <a href=\"https://fsf.org.in/\">هند</a> دارد."
 
 #. type: Content of: <p>
 msgid "Feel free to join them!"
