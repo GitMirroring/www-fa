@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: education.html\n"
-"POT-Creation-Date: 2021-04-17 14:55+0000\n"
-"PO-Revision-Date: 2022-05-08 19:24-0400\n"
+"POT-Creation-Date: 2022-05-09 06:27+0000\n"
+"PO-Revision-Date: 2022-05-12 22:48-0400\n"
 "Last-Translator: Amin Bandali <bandali@gnu.org>\n"
 "Language-Team: Persian <www-fa-general@gnu.org>\n"
 "Language: fa\n"
@@ -59,7 +59,7 @@ msgstr ""
 "غیرآزاد پشتیبانی می‌کند. <a href=\"https://my.fsf.org/give-students-"
 "userfreedom\">این دادخواست برای آزادی در کلاس درس را امضا کنید.</a>"
 
-#. type: Content of: <div><h2>
+#. type: Content of: <div><div><h2>
 msgid "Free Software and Education"
 msgstr "نرم‌افزار آزاد و آموزش و پرورش"
 
@@ -261,10 +261,9 @@ msgstr ""
 
 #. type: Content of: <div><p>
 msgid ""
-"Copyright &copy; 2011, 2012, 2014, 2016, 2020, 2021 Free Software "
-"Foundation, Inc."
+"Copyright &copy; 2011, 2012, 2014, 2020, 2022 Free Software Foundation, Inc."
 msgstr ""
-"<span dir=\"ltr\">Copyright &copy; 2011, 2012, 2014, 2016, 2020, 2021 Free "
+"<span dir=\"ltr\">Copyright &copy; 2011, 2012, 2014, 2020, 2022 Free "
 "Software Foundation, Inc.</span>"
 
 #. type: Content of: <div><p>
