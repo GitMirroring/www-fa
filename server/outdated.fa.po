@@ -99,9 +99,9 @@ msgstr ""
 #. #else 
 #. type: Content of: outside any tag (error?)
 msgid ""
-"Please see the <a href=\"/server/standards/README.translations.html"
-"\">Translations README</a> for information on maintaining translations of "
-"this article."
+"Please see the <a href=\"/server/standards/README.translations."
+"html\">Translations README</a> for information on maintaining translations "
+"of this article."
 msgstr ""
 "لطفا <a href=\"/server/standards/README.translations.html\">راهنمای ترجمه</"
 "a> را برای اطلاعات بیشتر دربارهٔ نگهداری ترجمه‌های این مقاله ببینید."

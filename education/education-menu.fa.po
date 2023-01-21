@@ -37,16 +37,16 @@ msgstr "<a href=\"/education/edu-resources.html#content\">منابع</a>"
 
 #. type: Content of: <div><div><dl><dt>
 msgid ""
-"<a href=\"/education/bigtech-threats-to-education-and-society.html#content"
-"\">Big Tech Threats</a>"
+"<a href=\"/education/bigtech-threats-to-education-and-society."
+"html#content\">Big Tech Threats</a>"
 msgstr ""
 "<a href=\"/education/bigtech-threats-to-education-and-society.html#content\" "
 "title=\"Big Tech Threats\">تهدیدهای بزرگ‌فناوری‌ها</a>"
 
 #. type: Content of: <div><div><dl><dt>
 msgid ""
-"<a href=\"/education/resisting-proprietary-software.html#content"
-"\">Resistance</a>"
+"<a href=\"/education/resisting-proprietary-software."
+"html#content\">Resistance</a>"
 msgstr ""
 "<a href=\"/education/resisting-proprietary-software.html#content\">مقاومت</a>"
 
