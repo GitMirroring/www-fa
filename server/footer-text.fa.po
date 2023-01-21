@@ -2,7 +2,7 @@
 # Copyright (C) 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2017 Free Software Foundation, Inc.
 # This file is distributed under the same license as the footer-text.html page.
 # Iiriix Esmaeeli <abbas AT gnu DOT org>, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2017.
-# Amin Bandali <bandali@gnu.org>, 2021.
+# Amin Bandali <bandali@gnu.org>, 2021-2023.
 # Oct 2014: reformat the FSF statement (T. Godefroy).
 # Nov 2017: update links.
 # Jan 2019: unfuzzify, remove obsolete phrase.
