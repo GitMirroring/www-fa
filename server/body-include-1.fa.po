@@ -2,15 +2,15 @@
 # Copyright (C) 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2017 Free Software Foundation, Inc.
 # This file is distributed under the same license as the body-include-1.html page.
 # Iiriix Esmaeeli <abbas AT gnu DOT org>, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2017.
-# Amin Bandali <bandali@gnu.org>, 2021-2022.
+# Amin Bandali <bandali@gnu.org>, 2021-2023.
 # Oct 2014: retrieve old translated strings (T. Godefroy).
 # April 2020: reorganize includes to fit new layout.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: body-include-1.html\n"
-"POT-Creation-Date: 2022-12-11 15:25+0000\n"
-"PO-Revision-Date: 2022-12-25 22:10-0500\n"
+"POT-Creation-Date: 2023-01-20 16:55+0000\n"
+"PO-Revision-Date: 2023-01-20 22:44-0500\n"
 "Last-Translator: Amin Bandali <bandali@gnu.org>\n"
 "Language-Team: Persian <www-fa-general@gnu.org>\n"
 "Language: fa\n"
@@ -22,26 +22,39 @@ msgstr ""
 msgid "<a class=\"skip\" href=\"#content\"><b>Skip to main text</b></a>"
 msgstr "<a class=\"skip\" href=\"#content\"><b>پرش به محتوا</b></a>"
 
-#. #echo encoding='none' var='fr_link' 
-#. type: Content of: <div><div><p>
+#. type: Content of: <div><form><div>
 msgid ""
-"The future of sharing is up to you! Join the FSF by Dec 31 to defend your "
-"freedom to share."
+"<input name=\"postURL\" type=\"hidden\" value=\"\" /> <input type=\"hidden\" "
+"name=\"group[25]\" value=\"1\" /> <input name=\"cancelURL\" type=\"hidden\" "
+"value=\"https://crm.fsf.org/civicrm/profile?reset=1&amp;gid=31\" /> <input "
+"name=\"_qf_default\" type=\"hidden\" value=\"Edit:cancel\" />"
 msgstr ""
-"آیندهٔ اشتراک‌گذاری به شما بستگی دارد! تا ۳۱ دسامبر به بنیاد نرم‌افزار آزاد "
-"بپیوندید تا از آزادی به‌اشتراک‌گذاری‌تان دفاع کنید."
+"<input name=\"postURL\" type=\"hidden\" value=\"\" /> <input type=\"hidden\" "
+"name=\"group[25]\" value=\"1\" /> <input name=\"cancelURL\" type=\"hidden\" "
+"value=\"https://crm.fsf.org/civicrm/profile?reset=1&amp;gid=31\" /> <input "
+"name=\"_qf_default\" type=\"hidden\" value=\"Edit:cancel\" />"
 
-#. #echo encoding='none'
-#.      var='fr_link' 
-#. type: Content of: <div><div><p>
-msgid "READ&nbsp;MORE"
-msgstr "بیشتر&nbsp;بخوانید"
+#. type: Content of: <div><form><div><label>
+msgid "<a href=\"//www.fsf.org/fss\">Free Software Supporter</a>:"
+msgstr "ماهنامهٔ <a href=\"//www.fsf.org/fss\">پشتیبان نرم‌افزار آزاد</a>:"
 
-#. #if expr="yes != $hide_goal"
-#.        
-#. type: Content of: <div><div><div>
-msgid "<span class=\"goal\">455&nbsp;Members</span>"
-msgstr "<span class=\"goal\">۴۵۵&nbsp;عضو</span>"
+#. type: Content of: <div><form><div>
+msgid ""
+"<input type=\"text\" id=\"frmEmail\" name=\"email-Primary\" size=\"18\" "
+"maxlength=\"80\" value=\"email address\" onfocus=\"this.value=''\"/> <input "
+"type=\"submit\" name=\"_qf_Edit_next\" value=\"Sign up\" />"
+msgstr ""
+"<input type=\"text\" id=\"frmEmail\" name=\"email-Primary\" size=\"18\" "
+"maxlength=\"80\" value=\"آدرس ایمیل\" onfocus=\"this.value=''\"/> <input "
+"type=\"submit\" name=\"_qf_Edit_next\" value=\"عضویت\" />"
+
+#. type: Content of: <div><div>
+msgid ""
+"<a href=\"https://www.fsf.org/associate/support_freedom?"
+"referrer=4052\">JOIN&nbsp;THE&nbsp;FSF</a>"
+msgstr ""
+"<a href=\"https://www.fsf.org/associate/support_freedom?referrer=4052\">به "
+"FSF بپیوندید!</a>"
 
 #. type: Content of: <div><p><a>
 msgid "<a href=\"/\">"
@@ -57,8 +70,8 @@ msgstr "<span class=\"hide\">سیستم‌عامل&nbsp;</span><strong>گنو</s
 
 #. type: Content of: <div><p>
 msgid ""
-"<small id=\"fsf-support\">Supported by the <a href=\"#mission-statement"
-"\">Free Software Foundation</a></small>"
+"<small id=\"fsf-support\">Supported by the <a href=\"#mission-"
+"statement\">Free Software Foundation</a></small>"
 msgstr ""
 "<small id=\"fsf-support\">با حمایت <a href=\"#mission-statement\">بنیاد "
 "نرم‌افزار آزاد</a></small>"
@@ -66,6 +79,10 @@ msgstr ""
 #. type: Content of: <div><div><div><a>
 msgid "<a href=\"//www.gnu.org/cgi-bin/estseek.cgi\">"
 msgstr "<a href=\"//www.gnu.org/cgi-bin/estseek.cgi\">"
+
+#. type: Attribute 'title' of: <div><div><div><a><img>
+msgid "Site search"
+msgstr "جستجوی سایت"
 
 #. type: Attribute 'alt' of: <div><div><div><a><img>
 msgid "&nbsp;[Search www.gnu.org]&nbsp;"
@@ -75,33 +92,14 @@ msgstr "&nbsp;[جستجو در گنو.ارگ]&nbsp;"
 msgid "</a>"
 msgstr "</a>"
 
-#. type: Content of: <div><div><div>
-msgid "<a href=\"#language-container\">LANGUAGES</a>"
-msgstr "<a href=\"#language-container\">زبان‌ها</a>"
+#. type: Content of: <div><div><div><a>
+msgid "<a href=\"#language-container\">"
+msgstr "<a href=\"#language-container\">"
 
-#~ msgid ""
-#~ "<input name=\"postURL\" type=\"hidden\" value=\"\" /> <input type=\"hidden"
-#~ "\" name=\"group[25]\" value=\"1\" /> <input name=\"cancelURL\" type="
-#~ "\"hidden\" value=\"https://crm.fsf.org/civicrm/profile?reset=1&amp;"
-#~ "gid=31\" /> <input name=\"_qf_default\" type=\"hidden\" value=\"Edit:"
-#~ "cancel\" />"
-#~ msgstr ""
+#. type: Attribute 'title' of: <div><div><div><a><img>
+msgid "Languages"
+msgstr "زبان‌ها"
 
-#~ msgid "<a href=\"//www.fsf.org/fss\">Free Software Supporter</a>:"
-#~ msgstr "ماهنامه <a href=\"//www.fsf.org/fss\">پشتیبان نرم‌افزار آزاد</a>:"
-
-#~ msgid ""
-#~ "<input type=\"text\" id=\"frmEmail\" name=\"email-Primary\" size=\"18\" "
-#~ "maxlength=\"80\" value=\"email address\" onfocus=\"this.value=''\"/> "
-#~ "<input type=\"submit\" name=\"_qf_Edit_next\" value=\"Sign up\" />"
-#~ msgstr ""
-#~ "<input type=\"text\" id=\"frmEmail\" name=\"email-Primary\" size=\"18\" "
-#~ "maxlength=\"80\" value=\"آدرس ایمیل\" onfocus=\"this.value=''\"/> <input "
-#~ "type=\"submit\" name=\"_qf_Edit_next\" value=\"عضویت\" />"
-
-#~ msgid ""
-#~ "<a href=\"https://www.fsf.org/associate/support_freedom?"
-#~ "referrer=4052\">JOIN&nbsp;THE&nbsp;FSF</a>"
-#~ msgstr ""
-#~ "<a href=\"https://www.fsf.org/associate/support_freedom?"
-#~ "referrer=4052\">به FSF بپیوندید!</a>"
+#. type: Attribute 'alt' of: <div><div><div><a><img>
+msgid "&nbsp;[Other languages]&nbsp;"
+msgstr "&nbsp;[دیگر زبان‌ها]&nbsp;"
