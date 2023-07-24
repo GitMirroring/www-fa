@@ -748,7 +748,7 @@ msgid "*GNUN-SLOT: TRANSLATOR'S CREDITS*"
 msgstr ""
 "ترجمه از <a href=\"mailto:sudo.k2latmanesh@tutamail.com\">K2latmanesh</a>."
 
-#. timestamp start
+#.  timestamp start 
 #. type: Content of: <div><p>
 msgid "Updated:"
 msgstr "آخرین به‌روزرسانی:"
