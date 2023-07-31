@@ -3,26 +3,26 @@
 # This file is distributed under the same license as the original article.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: philosophy.html\n"
 "POT-Creation-Date: 2022-10-20 10:26+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"Language: \n"
+"PO-Revision-Date: 2023-07-31 20:39+0330\n"
+"Last-Translator: K2latmanesh <sudo.k2latmanesh@tutamail.com>\n"
+"Language-Team: \n"
+"Language: fa\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.1.1\n"
 
 #. type: Content of: <title>
 msgid "Philosophy of the GNU Project - GNU Project - Free Software Foundation"
-msgstr ""
+msgstr "فلسفهٔ پروژهٔ گنو - پروژهٔ گنو - بنیاد نرم‌افزار آزاد"
 
 #. type: Content of: <h2>
 msgid "Philosophy of the GNU Project"
-msgstr ""
+msgstr "فلسفهٔ پروژه گنو"
 
 #. type: Content of: <div><div><p>
 msgid ""
@@ -30,14 +30,21 @@ msgid ""
 "issue is not about price.)  We developed the GNU operating system so that "
 "users can have freedom in their computing."
 msgstr ""
+"<em>نرم‌افزار آزاد</em> بدین معناست که کاربران نرم‌افزار از حق آزادی "
+"برخوردارند.  (پای قیمت در میان نیست.)  ما سیستم‌عامل گنو را توسعه دادیم تا "
+"کاربران بتوانند در امور رایانه‌ای خود از حق آزادی بهره‌مند شوند."
 
 #. type: Content of: <div><div><p>
 msgid ""
-"Specifically, free software means users have the <a "
-"href=\"/philosophy/free-sw.html\">four essential freedoms</a>: (0) to run "
-"the program, (1) to study and change the program in source code form, (2) to "
-"redistribute exact copies, and (3) to distribute modified versions."
+"Specifically, free software means users have the <a href=\"/philosophy/free-"
+"sw.html\">four essential freedoms</a>: (0) to run the program, (1) to study "
+"and change the program in source code form, (2) to redistribute exact "
+"copies, and (3) to distribute modified versions."
 msgstr ""
+"دقیق‌تر بگوییم، نرم‌افزار آزاد بدین معناست که کاربران از <a href=\"/philosophy/"
+"free-sw.html\">چهار آزادی بنیادی برخوردار هستند</a>: (۰) آزادی اجرا، (۱) "
+"آزادی مطالعه و تغییر برنامه در قالب کُد منبع، (۲) آزادی بازتوزیع رونوشت‌های "
+"مشابه و (۳) آزادی توزیع نگارش‌های تغییریافته."
 
 #. type: Content of: <div><div><p>
 msgid ""
@@ -46,162 +53,203 @@ msgid ""
 "facilities are why software is useful; we believe a program's users should "
 "be free to take advantage of them, not solely its developer."
 msgstr ""
+"نرم‌افزار با چیزهای مادی&mdash;نظیر صندلی، ساندویچ و گازوئیل&mdash;از این جهت "
+"که می‌توان آن را آسان‌تر رونوشت‌برداری کرد و تغییر داد، متفاوت است.  کاربردی "
+"بودن نرم‌افزار به دلیل همین ویژگی‌هاست؛ ما بر این باوریم که کاربران یک "
+"نرم‌افزار نیز باید از آنها بهره‌مند شوند، نه فقط توسعه‌دهنده‌اش."
 
 #. type: Content of: <div><div><div><p>
 msgid ""
 "The articles in the short list below give an overview of GNU philosophy. For "
-"further reading, please check the menu above, especially <b><a "
-"href=\"/philosophy/essays-and-articles.html\">Essays &amp; Articles</a></b>, "
-"and <b><a href=\"/philosophy/speeches-and-interviews.html\"> Speeches &amp; "
+"further reading, please check the menu above, especially <b><a href=\"/"
+"philosophy/essays-and-articles.html\">Essays &amp; Articles</a></b>, and "
+"<b><a href=\"/philosophy/speeches-and-interviews.html\"> Speeches &amp; "
 "Interviews</a></b>."
 msgstr ""
+"این مطلب به طور موردی نیم‌نگاهی به فلسفهٔ پروژهٔ گنو می‌اندازد. برای مطالب بیشتر "
+"سری به فهرست بالا، به ویژه بخش <b><a href=\"/philosophy/essays-and-articles."
+"html\">مقالات و نوشته‌ها</a></b> و <b><a href=\"/philosophy/speeches-and-"
+"interviews.html\"> سخنرانی‌ها و مصاحبه‌ها</a></b>."
 
 #. type: Content of: <div><div><p>
 msgid ""
-"See the <a href=\"/audio-video/philosophy-recordings.html\"> "
-"Audio&nbsp;&amp;&nbsp;Video section</a> for recordings of Richard Stallman's "
-"speeches."
+"See the <a href=\"/audio-video/philosophy-recordings.html\"> Audio&nbsp;&amp;"
+"&nbsp;Video section</a> for recordings of Richard Stallman's speeches."
 msgstr ""
+"سری به <a href=\"/audio-video/philosophy-recordings.html\"> بخش صوتی&nbsp;"
+"&amp;&nbsp;تصویری</a> بزنید تا سخنرانی‌های ضبط‌شدهٔ ریچارد استالمن را ببینید."
 
 #. type: Content of: <h3>
 msgid "Introduction"
-msgstr ""
+msgstr "مقدمه"
 
 #. type: Content of: <div><div><ul><li>
 msgid "<a href=\"/philosophy/free-sw.html\">What is Free Software?</a>"
-msgstr ""
+msgstr "<a href=\"/philosophy/free-sw.html\">نرم‌افزار آزاد چیست؟</a>"
 
 #. type: Content of: <div><div><ul><li>
 msgid ""
 "<a href=\"/philosophy/free-software-even-more-important.html\"> Why we must "
 "insist on free software</a>"
 msgstr ""
+"<a href=\"/philosophy/free-software-even-more-important.html\"> چرا باید بر "
+"نرم‌افزار آزاد پافشاری کنیم؟</a>"
 
 #. type: Content of: <div><div><ul><li>
 msgid ""
 "<a href=\"/proprietary/proprietary.html\"> Proprietary Software Is Often "
 "Malware</a>"
 msgstr ""
+"<a href=\"/proprietary/proprietary.html\"> نرم‌افزار انحصاری معمولا بدافزار "
+"است</a>"
 
 #. type: Content of: <div><div><ul><li>
 msgid "<a href=\"/gnu/gnu.html\">History of GNU/Linux</a>"
-msgstr ""
+msgstr "<a href=\"/gnu/gnu.html\">تاریخچه گنو/لینوکس</a>"
 
 #. type: Content of: <div><div><ul><li>
 msgid "<a href=\"/philosophy/pragmatic.html\">Copyleft: Pragmatic Idealism</a>"
-msgstr ""
+msgstr "<a href=\"/philosophy/pragmatic.html\">کپی‌لفت: عمل‌گرایی آرمانی</a>"
 
 #. type: Content of: <div><div><ul><li>
 msgid ""
 "<a href=\"/philosophy/free-doc.html\">Why Free Software Needs Free "
 "Documentation</a>"
 msgstr ""
+"<a href=\"/philosophy/free-doc.html\">چرا نرم‌افزار آزاد به مستندات آزاد "
+"نیازمند است؟</a>"
 
 #. type: Content of: <div><div><ul><li>
 msgid "<a href=\"/philosophy/selling.html\">Selling Free Software</a> is OK!"
 msgstr ""
+"<a href=\"/philosophy/selling.html\">فروش نرم‌افزار آزاد</a> ایرادی ندارد!"
 
 #. type: Content of: <div><div><ul><li>
 msgid ""
-"<a href=\"/philosophy/fs-motives.html\">Motives For Writing Free "
-"Software</a>"
+"<a href=\"/philosophy/fs-motives.html\">Motives For Writing Free Software</a>"
 msgstr ""
+"<a href=\"/philosophy/fs-motives.html\">انگیزه‌های نوشتن نرم‌افزار آزاد</a>"
 
 #. type: Content of: <div><div><ul><li>
 msgid ""
 "<a href=\"/philosophy/right-to-read.html\">The Right to Read: A Dystopian "
 "Short Story</a> by Richard Stallman"
 msgstr ""
+"<a href=\"/philosophy/right-to-read.html\">حق خواندن: داستانی کوتاه دربارهٔ "
+"یک ویران‌شهر</a> by Richard Stallman"
 
 #. type: Content of: <div><div><ul><li>
 msgid ""
 "<a href=\"/philosophy/open-source-misses-the-point.html\">Why &ldquo;Open "
 "Source&rdquo; Misses the Point of Free Software</a>"
 msgstr ""
+"<a href=\"/philosophy/open-source-misses-the-point.html\">چرا «متن‌باز "
+"(اوپن‌سورس)» هدف اصلی نرم‌افزار آزاد را برآورده نمی‌کند</a>"
 
 #. type: Content of: <div><div><ul><li>
 msgid ""
-"<a "
-"href=\"/philosophy/when-free-software-isnt-practically-superior.html\">When "
-"Free Software Isn't (Practically) Superior</a>"
+"<a href=\"/philosophy/when-free-software-isnt-practically-superior."
+"html\">When Free Software Isn't (Practically) Superior</a>"
 msgstr ""
+"<a href=\"/philosophy/when-free-software-isnt-practically-superior."
+"html\">هنگامی که نرم‌افزار آزاد (در عملکرد) برتر نیست</a>"
 
 #. type: Content of: <div><div><ul><li>
 msgid ""
 "<a href=\"/philosophy/government-free-software.html\">Measures Governments "
 "Can Use to Promote Free Software</a>"
 msgstr ""
+"<a href=\"/philosophy/government-free-software.html\">تدابیری که دولت‌ها "
+"می‌توانند برای ترویج نرم‌افزار آزاد در نظر بگیرند</a>"
 
 #. type: Content of: <div><div><ul><li>
 msgid "<a href=\"/education/education.html\">Free Software and Education</a>"
-msgstr ""
+msgstr "<a href=\"/education/education.html\">نرم‌افزار آزاد و آموزش</a>"
 
 #. type: Content of: <div><div><ul><li>
 msgid ""
 "<a href=\"/philosophy/limit-patent-effect.html\">Giving the Software Field "
 "Protection from Patents</a>"
 msgstr ""
+"<a href=\"/philosophy/limit-patent-effect.html\">محافظت از نرم‌افزار آزاد در "
+"زمینهٔ حق امتیاز (Patent)</a>"
 
 #. type: Content of: <div><div><p>
 msgid ""
-"We also keep a list of <a "
-"href=\"/links/links.html#FreedomOrganizations\">Organizations that Work for "
-"Freedom in Computer Development and Electronic Communications</a>."
+"We also keep a list of <a href=\"/links/links."
+"html#FreedomOrganizations\">Organizations that Work for Freedom in Computer "
+"Development and Electronic Communications</a>."
 msgstr ""
+"ما همچنین فهرستی داریم از <a href=\"/links/links."
+"html#FreedomOrganizations\">سازمان‌هایی که در راستای آزادی توسعهٔ رایانه‌ای و "
+"ارتباطات الکترونیک کار می‌کنند</a>."
 
 #. TRANSLATORS: Use space (SPC) as msgstr if you don't have notes.
 #. type: Content of: <div>
 msgid "*GNUN-SLOT: TRANSLATOR'S NOTES*"
-msgstr ""
+msgstr " "
 
 #. type: Content of: <div><div><p>
 msgid ""
-"Please send general FSF &amp; GNU inquiries to <a "
-"href=\"mailto:gnu@gnu.org\">&lt;gnu@gnu.org&gt;</a>.  There are also <a "
-"href=\"/contact/\">other ways to contact</a> the FSF.  Broken links and "
-"other corrections or suggestions can be sent to <a "
-"href=\"mailto:webmasters@gnu.org\">&lt;webmasters@gnu.org&gt;</a>."
+"Please send general FSF &amp; GNU inquiries to <a href=\"mailto:gnu@gnu."
+"org\">&lt;gnu@gnu.org&gt;</a>.  There are also <a href=\"/contact/\">other "
+"ways to contact</a> the FSF.  Broken links and other corrections or "
+"suggestions can be sent to <a href=\"mailto:webmasters@gnu.org\">&lt;"
+"webmasters@gnu.org&gt;</a>."
 msgstr ""
+"لطفا پرسش‌های کلی مربوط به بنیاد نرم‌افزار آزاد و گنو را به <a href=\"mailto:"
+"gnu@gnu.org\">&lt;gnu@gnu.org&gt;</a> بفرستید.  همچنین <a href=\"/contact/"
+"\">راه‌های دیگری</a> برای تماس با بنیاد .  پیوندهای شکسته و سایر پیشنهادات و "
+"ویرایش‌های خود را هم می‌توانید به <a href=\"mailto:webmasters@gnu.org\">&lt;"
+"webmasters@gnu.org&gt;</a> بفرستید."
 
-#.  TRANSLATORS: Ignore the original text in this paragraph,
-#.         replace it with the translation of these two:
 #
-#.         We work hard and do our best to provide accurate, good quality
-#.         translations.  However, we are not exempt from imperfection.
-#.         Please send your comments and general suggestions in this regard
-#.         to <a href="mailto:web-translators@gnu.org">
 #
-#.         &lt;web-translators@gnu.org&gt;</a>.</p>
 #
-#.         <p>For information on coordinating and contributing translations of
-#.         our web pages, see <a
-#.         href="/server/standards/README.translations.html">Translations
-#.         README</a>. 
+#. TRANSLATORS: Ignore the original text in this paragraph,
+#. replace it with the translation of these two:
+#. We work hard and do our best to provide accurate, good quality
+#. translations.  However, we are not exempt from imperfection.
+#. Please send your comments and general suggestions in this regard
+#. to <a href="mailto:web-translators@gnu.org">
+#. &lt;web-translators@gnu.org&gt;</a>.</p>
+#. <p>For information on coordinating and contributing translations of
+#. our web pages, see <a
+#. href="/server/standards/README.translations.html">Translations
+#. README</a>.
 #. type: Content of: <div><div><p>
 msgid ""
-"Please see the <a "
-"href=\"/server/standards/README.translations.html\">Translations README</a> "
-"for information on coordinating and contributing translations of this "
-"article."
+"Please see the <a href=\"/server/standards/README.translations."
+"html\">Translations README</a> for information on coordinating and "
+"contributing translations of this article."
 msgstr ""
+"ما سخت کار می‌کنیم و همواره در تلاش هستیم تا ترجمه‌های دقیق و با کیفیت ارائه "
+"دهیم.  با این حال، عاری از نقص نیستیم.  لطفا نظرات و پیشنهادات خود در این "
+"زمینه را به <a href=\"mailto:web-translators@gnu.org\">&lt;web-"
+"translators@gnu.org&gt;</a> ارسال نمایید. برای اطلاعات بیشتر در مورد هماهنگی "
+"و مشارکت در ترجمهٔ صفحات وب ما، <a href=\"/server/standards/README."
+"translations.html\">راهنمای ترجمه</a> را ببینید."
 
 #. type: Content of: <div><p>
 msgid "Copyright &copy; 2013, 2015-2018, 2022 Free Software Foundation, Inc."
-msgstr ""
+msgstr "Copyright &copy; 2013, 2015-2018, 2022 Free Software Foundation, Inc."
 
 #. type: Content of: <div><p>
 msgid ""
-"This page is licensed under a <a rel=\"license\" "
-"href=\"http://creativecommons.org/licenses/by-nd/4.0/\">Creative Commons "
-"Attribution-NoDerivatives 4.0 International License</a>."
+"This page is licensed under a <a rel=\"license\" href=\"http://"
+"creativecommons.org/licenses/by-nd/4.0/\">Creative Commons Attribution-"
+"NoDerivatives 4.0 International License</a>."
 msgstr ""
+"این صفحه تحت <a rel=\"license\" href=\"http://creativecommons.org/licenses/"
+"by-nd/4.0/deed.fa\">پروانهٔ کریتیو کامنز نسبت‌دادن-بدون‌انشقاق ۴.۰ بین‌المللی</"
+"a> قرار دارد."
 
 #. TRANSLATORS: Use space (SPC) as msgstr if you don't want credits.
 #. type: Content of: <div><div>
 msgid "*GNUN-SLOT: TRANSLATOR'S CREDITS*"
-msgstr ""
+msgstr " "
 
-#.  timestamp start 
+#. timestamp start
 #. type: Content of: <div><p>
 msgid "Updated:"
-msgstr ""
+msgstr "آخرین به‌روزرسانی:"
