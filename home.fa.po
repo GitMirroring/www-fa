@@ -10,8 +10,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: home.html\n"
-"POT-Creation-Date: 2023-04-15 16:25+0000\n"
-"PO-Revision-Date: 2023-07-23 23:44-0400\n"
+"POT-Creation-Date: 2023-11-26 10:55+0000\n"
+"PO-Revision-Date: 2023-12-14 01:00-0500\n"
 "Last-Translator: Amin Bandali <bandali@gnu.org>\n"
 "Language-Team: Persian <www-fa-general@gnu.org>\n"
 "Language: fa\n"
@@ -52,18 +52,6 @@ msgid ""
 msgstr ""
 "گنو تنها سیستم‌عاملی است که مشخصا با هدف اهدای آزادی به کاربرانش توسعه داده "
 "شده است.  گنو چیست، و پای چه آزادی‌ای در میان است؟"
-
-#. type: Content of: <p><a>
-msgid "<a href=\"/gnu40/\">"
-msgstr "<a href=\"/gnu40/\">"
-
-#. type: Attribute 'alt' of: <p><a><img>
-msgid "40th GNU Anniversary Hacker Meeting"
-msgstr "گردهمایی هکرهای گنو به مناسبت چهلمین سالگرد"
-
-#. type: Content of: <div><div><div><h3>
-msgid "</a>"
-msgstr "</a>"
 
 #. type: Attribute 'label' of: <div><div><div><video><track>
 msgid "English"
@@ -134,6 +122,10 @@ msgstr "<a href=\"/distros/screenshots/dragora-ice.png\">"
 msgid ""
 "&nbsp;[Screenshot of Dragora&nbsp;3.0-beta1 with IceWM window manager]&nbsp;"
 msgstr "&nbsp;[عکس صفحه دراگورا&nbsp;۳.۰-بتا۱ با مدیر پنجره IceWM]&nbsp;"
+
+#. type: Content of: <div><div><div><h3>
+msgid "</a>"
+msgstr "</a>"
 
 #. type: Content of: <div><div><div><div><p>
 msgid ""
@@ -492,6 +484,14 @@ msgstr "&mdash;بنجامین فرانکلین"
 
 #. type: Content of: <div><div><div><p>
 msgid ""
+"This year, choose Freedom as a gift. <strong><a href=\"https://www.fsf.org/"
+"givingguide/v14/\"> Ethical Tech Giving Guide</a></strong>"
+msgstr ""
+"امسال، آزادی را هدیه دهید. <strong><a href=\"https://www.fsf.org/givingguide/"
+"v14/\"> راهنمای اهدای تکنولوژی اخلاقی</a></strong>"
+
+#. type: Content of: <div><div><div><p>
+msgid ""
 "The GNU Project strongly urges the community to communicate in ways that are "
 "friendly, welcoming and kind. See the <a href=\"/philosophy/kind-"
 "communication.html\"> GNU Kind Communications Guidelines</a>."
@@ -583,10 +583,14 @@ msgstr ""
 #. type: Content of: <div><div><div><ul><li>
 msgid ""
 "<a href=\"/software/cfengine/\">cfengine</a>, <a href=\"/software/halifax/"
-"\">halifax</a>, <a href=\"/software/quickthreads/\">quickthreads</a>"
+"\">halifax</a>, <a href=\"/software/quickthreads/\">quickthreads</a>, <a "
+"href=\"/software/guile-sdl/\">guile-sdl</a>, <a href=\"/software/superopt/"
+"\">superopt</a>"
 msgstr ""
 "<a href=\"/software/cfengine/\">cfengine</a>, <a href=\"/software/halifax/"
-"\">halifax</a>, <a href=\"/software/quickthreads/\">quickthreads</a>"
+"\">halifax</a>, <a href=\"/software/quickthreads/\">quickthreads</a>, <a "
+"href=\"/software/guile-sdl/\">guile-sdl</a>, <a href=\"/software/superopt/"
+"\">superopt</a>"
 
 #. type: Content of: <div><div><div><p>
 msgid "Also, these packages are looking for co-maintainers:"

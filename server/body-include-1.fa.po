@@ -9,52 +9,38 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: body-include-1.html\n"
-"POT-Creation-Date: 2023-07-31 16:56+0000\n"
-"PO-Revision-Date: 2023-07-31 16:17-0400\n"
+"POT-Creation-Date: 2023-11-14 06:26+0000\n"
+"PO-Revision-Date: 2023-12-14 01:08-0500\n"
 "Last-Translator: Amin Bandali <bandali@gnu.org>\n"
 "Language-Team: Persian <www-fa-general@gnu.org>\n"
 "Language: fa\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
 #. type: Content of: <div>
 msgid "<a class=\"skip\" href=\"#content\"><b>Skip to main text</b></a>"
 msgstr "<a class=\"skip\" href=\"#content\"><b>پرش به متن اصلی</b></a>"
 
-#. type: Content of: <div><form><div>
+#. #echo encoding='none' var='fr_link' 
+#. type: Content of: <div><div><p>
 msgid ""
-"<input name=\"postURL\" type=\"hidden\" value=\"\" /> <input type=\"hidden\" "
-"name=\"group[25]\" value=\"1\" /> <input name=\"cancelURL\" type=\"hidden\" "
-"value=\"https://crm.fsf.org/civicrm/profile?reset=1&amp;gid=31\" /> <input "
-"name=\"_qf_default\" type=\"hidden\" value=\"Edit:cancel\" />"
+"<b>Invest in the future: Donate by Dec 31</b> to fuel our advocacy for free "
+"software in education!"
 msgstr ""
-"<input name=\"postURL\" type=\"hidden\" value=\"\" /> <input type=\"hidden\" "
-"name=\"group[25]\" value=\"1\" /> <input name=\"cancelURL\" type=\"hidden\" "
-"value=\"https://crm.fsf.org/civicrm/profile?reset=1&amp;gid=31\" /> <input "
-"name=\"_qf_default\" type=\"hidden\" value=\"Edit:cancel\" />"
+"<b>در آینده سرمایه‌گذاری کنید: تا ۳۱ دسامبر کمک کنید</b> تا حمایتمان از آزادی "
+"نرم‌افزار در آموزش را تقویت کنید!"
 
-#. type: Content of: <div><form><div><label>
-msgid "<a href=\"//www.fsf.org/fss\">Free Software Supporter</a>:"
-msgstr "ماهنامهٔ <a href=\"//www.fsf.org/fss\">پشتیبان نرم‌افزار آزاد</a>:"
+#. #echo encoding='none'
+#.      var='fr_link' 
+#. type: Content of: <div><div><p>
+msgid "Donate&nbsp;Now"
+msgstr "همکنون کمک کنید"
 
-#. type: Content of: <div><form><div>
-msgid ""
-"<input type=\"text\" id=\"frmEmail\" name=\"email-Primary\" size=\"18\" "
-"maxlength=\"80\" value=\"email address\" onfocus=\"this.value=''\"/> <input "
-"type=\"submit\" name=\"_qf_Edit_next\" value=\"Sign up\" />"
-msgstr ""
-"<input type=\"text\" id=\"frmEmail\" name=\"email-Primary\" size=\"18\" "
-"maxlength=\"80\" value=\"نشانی پست‌الکترونیک\" onfocus=\"this.value=''\"/> "
-"<input type=\"submit\" name=\"_qf_Edit_next\" value=\"عضویت\" />"
-
-#. type: Content of: <div><div>
-msgid ""
-"<a href=\"https://www.fsf.org/associate/support_freedom?"
-"referrer=4052\">JOIN&nbsp;THE&nbsp;FSF</a>"
-msgstr ""
-"<a href=\"https://www.fsf.org/associate/support_freedom?"
-"referrer=4052\">به&nbsp;FSF&nbsp;بپیوندید</a>"
+#. #if expr="yes != $hide_goal" 
+#. type: Content of: <div><div><div>
+msgid "<span class=\"goal\">$375,000</span>"
+msgstr "<span class=\"goal\">۳۷۵٫۰۰۰ دلار</span>"
 
 #. type: Content of: <div><p><a>
 msgid "<a href=\"/\">"
