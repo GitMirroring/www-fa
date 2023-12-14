@@ -1,15 +1,16 @@
-# LANGUAGE translation of https://www.gnu.org/philosophy/philosophy.html
-# Copyright (C) YEAR Free Software Foundation, Inc.
+# Persian translation of https://www.gnu.org/philosophy/philosophy.html
+# Copyright (C) 2023 Free Software Foundation, Inc.
 # This file is distributed under the same license as the original article.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# K2latmanesh <sudo.k2latmanesh@tutamail.com>, 2023.
+# Amin Bandali <bandali@gnu.org>, 2023.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: philosophy.html\n"
 "POT-Creation-Date: 2022-10-20 10:26+0000\n"
-"PO-Revision-Date: 2023-07-31 20:39+0330\n"
+"PO-Revision-Date: 2023-12-13 21:32-0500\n"
 "Last-Translator: K2latmanesh <sudo.k2latmanesh@tutamail.com>\n"
-"Language-Team: \n"
+"Language-Team: Persian <www-fa-general@gnu.org>\n"
 "Language: fa\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -53,9 +54,9 @@ msgid ""
 "facilities are why software is useful; we believe a program's users should "
 "be free to take advantage of them, not solely its developer."
 msgstr ""
-"نرم‌افزار با چیزهای مادی&mdash;نظیر صندلی، ساندویچ و گازوئیل&mdash;از این جهت "
-"که می‌توان آن را آسان‌تر رونوشت‌برداری کرد و تغییر داد، متفاوت است.  کاربردی "
-"بودن نرم‌افزار به دلیل همین ویژگی‌هاست؛ ما بر این باوریم که کاربران یک "
+"نرم‌افزار با چیزهای مادی &mdash; نظیر صندلی، ساندویچ و گازوئیل &mdash; از این "
+"جهت که می‌توان آن را آسان‌تر رونوشت‌برداری کرد و تغییر داد، متفاوت است.  "
+"کاربردی بودن نرم‌افزار به دلیل همین ویژگی‌هاست؛ ما بر این باوریم که کاربران یک "
 "نرم‌افزار نیز باید از آنها بهره‌مند شوند، نه فقط توسعه‌دهنده‌اش."
 
 #. type: Content of: <div><div><div><p>
@@ -67,9 +68,9 @@ msgid ""
 "Interviews</a></b>."
 msgstr ""
 "این مطلب به طور موردی نیم‌نگاهی به فلسفهٔ پروژهٔ گنو می‌اندازد. برای مطالب بیشتر "
-"سری به فهرست بالا، به ویژه بخش <b><a href=\"/philosophy/essays-and-articles."
-"html\">مقالات و نوشته‌ها</a></b> و <b><a href=\"/philosophy/speeches-and-"
-"interviews.html\"> سخنرانی‌ها و مصاحبه‌ها</a></b>."
+"سری بزنید به فهرست بالا، به ویژه بخش <b><a href=\"/philosophy/essays-and-"
+"articles.html\">مقالات و نوشته‌ها</a></b> و <b><a href=\"/philosophy/speeches-"
+"and-interviews.html\"> سخنرانی‌ها و مصاحبه‌ها</a></b>."
 
 #. type: Content of: <div><div><p>
 msgid ""
@@ -100,12 +101,12 @@ msgid ""
 "<a href=\"/proprietary/proprietary.html\"> Proprietary Software Is Often "
 "Malware</a>"
 msgstr ""
-"<a href=\"/proprietary/proprietary.html\"> نرم‌افزار انحصاری معمولا بدافزار "
+"<a href=\"/proprietary/proprietary.html\"> نرم‌افزار انحصاری معمولاً بدافزار "
 "است</a>"
 
 #. type: Content of: <div><div><ul><li>
 msgid "<a href=\"/gnu/gnu.html\">History of GNU/Linux</a>"
-msgstr "<a href=\"/gnu/gnu.html\">تاریخچه گنو/لینوکس</a>"
+msgstr "<a href=\"/gnu/gnu.html\">تاریخچهٔ گنو/لینوکس</a>"
 
 #. type: Content of: <div><div><ul><li>
 msgid "<a href=\"/philosophy/pragmatic.html\">Copyleft: Pragmatic Idealism</a>"
@@ -136,7 +137,7 @@ msgid ""
 "Short Story</a> by Richard Stallman"
 msgstr ""
 "<a href=\"/philosophy/right-to-read.html\">حق خواندن: داستانی کوتاه دربارهٔ "
-"یک ویران‌شهر</a> by Richard Stallman"
+"یک ویران‌شهر</a> از ریچارد استالمن"
 
 #. type: Content of: <div><div><ul><li>
 msgid ""

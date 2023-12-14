@@ -1,15 +1,16 @@
-# LANGUAGE translation of https://www.gnu.org/philosophy/free-software-intro.html
-# Copyright (C) YEAR Free Software Foundation, Inc.
+# Persian translation of https://www.gnu.org/philosophy/free-software-intro.html
+# Copyright (C) 2023 Free Software Foundation, Inc.
 # This file is distributed under the same license as the original article.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# K2latmanesh <sudo.k2latmanesh@tutamail.com>, 2023.
+# Amin Bandali <bandali@gnu.org>, 2023.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: free-software-intro.html\n"
 "POT-Creation-Date: 2021-09-11 09:56+0000\n"
-"PO-Revision-Date: 2023-09-13 16:55+0330\n"
+"PO-Revision-Date: 2023-12-14 00:39-0500\n"
 "Last-Translator: K2latmanesh <sudo.k2latmanesh@tutamail.com>\n"
-"Language-Team: \n"
+"Language-Team: Persian <www-fa-general@gnu.org>\n"
 "Language: fa\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -35,15 +36,15 @@ msgstr ""
 "مردم از سیستم‌عامل‌های آزاد مانند <a href=\"/gnu/linux-and-gnu.html\">گنو/"
 "لینوکس</a>، به دلایل گوناگونی استفاده می‌کنند.  بسیاری از کاربران به دلایل "
 "کاربردی سراغ این سیستم‌ها می‌روند: این سیستم قدرتمند و قابل اتکاست و تغییر "
-"دادن نرم‌افزارش برای انجامِ کار دلخواه‌تان، بسیار راحت است."
+"دادن نرم‌افزارش برای انجامِ کار دلخواهتان، بسیار راحت است."
 
 #. type: Content of: <div><p>
 msgid ""
 "Those are good reasons&mdash;but there is more at stake than just "
 "convenience.  What's at stake is your freedom, and your community."
 msgstr ""
-"اینها دلایل خوبی است&mdash;اما پای مسئله‌ای بسیار مهم‌تر از راحتی در میان "
-"است.  مسئلهٔ آزادی‌ و اجتماع‌تان."
+"اینها دلایل خوبی است &mdash; اما پای مسئله‌ای بسیار مهم‌تر از راحتی در میان "
+"است.  مسئلهٔ آزادی و اجتماعتان."
 
 #. type: Content of: <div><p>
 msgid ""
@@ -58,7 +59,7 @@ msgstr ""
 "دیدگاه جنبش نرم‌افزار آزاد چنین است که کاربران رایانه از <a href=\"/"
 "philosophy/why-free.html\">حق تشکیل اجتماع برخوردارند</a>.  شما باید از "
 "آزادی تغییر کُد منبع برخوردار باشید تا نرم‌افزار آنچه دلخواه شما است را انجام "
-"دهد.  شما باید از آزادی کمک به دوستان‌تان برخوردار باشید تا بتوانید "
+"دهد.  شما باید از آزادی کمک به دوستانتان برخوردار باشید تا بتوانید "
 "رونوشت‌هایی از نرم‌افزارهای دیگران را با آنان شریک شوید.  همچنین باید از آزادی "
 "ایجاد اجتماع برخوردار باشید تا بتوانید نگارش‌های بهبودیافتهٔ نرم‌افزار را منتشر "
 "کرده و به دیگران هم امکان استفاده از آنها را بدهید."
@@ -86,12 +87,12 @@ msgid ""
 "qualify, and why some other licenses are too restrictive to qualify."
 msgstr ""
 "<a href=\"/philosophy/free-sw.html\">تعریف کامل</a> ما از نرم‌افزار آزاد نحوهٔ "
-"ارزیابی‌مان از پروانه‌های نرم‌افزاری را نشان می‌دهد&mdash;شیوه‌ای که در آن با "
+"ارزیابی‌مان از پروانه‌های نرم‌افزاری را نشان می‌دهد &mdash; شیوه‌ای که در آن با "
 "توجه به پروانهٔ نرم‌افزار درباره آزاد بودن یا نبودن آن تصمیم می‌گیریم.  همچنین "
 "در مقالات مربوط به <a href=\"/philosophy/essays-and-articles."
 "html#LicensingFreeSoftware\">پروانه‌های نرم‌افزاری</a> به بررسی مزایا و معایب "
-"برخی پروانه‌هایی که تاییدشان می‌کنیم پرداخته‌ایم و توضیح داده‌ایم که چرا بعضی "
-"پروانه‌ها برای تایید شدن زیادی محدودکننده هستند."
+"برخی پروانه‌هایی که تأییدشان می‌کنیم پرداخته‌ایم و توضیح داده‌ایم که چرا بعضی "
+"پروانه‌ها برای تأیید شدن زیادی محدودکننده هستند."
 
 #. type: Content of: <div><p>
 msgid ""
@@ -109,7 +110,7 @@ msgstr ""
 "misses-the-point.html\">دیدگاه‌هایی بسیار متفاوت از آنچه ما می‌گوییم</a> عجین "
 "شد.  این دیدگاه‌ها تنها به مزایای کاربردی نرم‌افزار آزاد می‌پردازند و از مسائل "
 "ژرف‌تری همچون آزادی و همبستگی اجتماعی که جنبش نرم‌افزار آزاد در پی آنهاست سخن "
-"نمی‌گویند.  اندیشه متن‌باز تا حدودی قابل قبول است، اما تنها ظاهر مسئله را "
+"نمی‌گویند.  اندیشهٔ متن‌باز تا حدودی قابل قبول است، اما تنها ظاهر مسئله را "
 "می‌بیند.  با کار کردن به همراه حامیان متن‌باز در فعالیت‌های کاربردی مانند توسعهٔ "
 "نرم‌افزار مشکلی نداریم، اما دیدگاه‌هایشان را نمی‌پذیریم و از فعالیت تحت عنوان "
 "متن‌باز (اوپن‌سورس) خودداری می‌کنیم."
